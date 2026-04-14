@@ -1,0 +1,58 @@
+.navBtn {
+  text-transform: capitalize !important;
+  color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.navBtn:hover {
+  color: #ff5252 !important;
+}
+
+.categoryPanel button{
+    text-transform:  capitalize !important;
+}
+/* first dropdown */
+/* main dropdown hidden */
+.nav li .submenu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.2s ease-in-out;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+
+/* show dropdown when hover */
+.nav li:hover .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0px);
+  top: 100%;
+  pointer-events: auto;
+}
+.nav li .submenu li:hover button{
+  color: #ff5252 !important;
+}
+
+/* submenu position */
+.nav li {
+  position: relative;
+}
+
+/* dropdown container */
+/* .nav li .submenu {
+  position: absolute;
+  left: 0;
+  top: 120%;
+  background: #fff;
+  z-index: 999;
+  border-radius: 10px;
+  overflow: hidden;
+  min-width: 420px; 
+} */
+
+/* list hover color */
+/* .nav li .submenu li button:hover {
+  color: #ff5252 !important;
+  background: rgba(0, 0, 0, 0.05) !important;
+} */
